@@ -45,7 +45,7 @@ The last cell prints `Final smoke test passed: all checks OK`.
 |---|---|---|
 | Stage 1 demo (EDA, split, baseline models) | Lab 5 | `af3ed49` |
 | Stage 2 demo (trees, MLP, tuning, final model) | Lab 8 | `488ac9a` |
-| Stage 3 final demo (PCA/clustering, cross-validation, threshold, final test, failure analysis) | Lab 11 | *(add the final commit hash)* |
+| Stage 3 final demo (PCA/clustering, cross-validation, threshold, final test, failure analysis) | Lab 11 | 4dbbcb9 |
 
 ## Planning documents
 - **[docs/PLAN.md](docs/PLAN.md)** — checklist and deadlines
