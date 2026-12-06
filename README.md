@@ -50,7 +50,10 @@ the same test split, and reproduces the notebook's test scores without retrainin
 |---|---|---|
 | Stage 1 demo (EDA, split, baseline models) | Lab 5 | `af3ed49` |
 | Stage 2 demo (trees, MLP, tuning, final model) | Lab 8 | `488ac9a` |
-| Stage 3 final demo (PCA/clustering, cross-validation, threshold, final test, failure analysis) | Lab 11 | d0662a5 |
+| Stage 3 final demo (PCA/clustering, cross-validation, threshold, final test, failure analysis) | Lab 11 | `d0662a5` |
+| **Final submission** (notebook restarted and run top to bottom, report) | Dec 9 | `2bdae10` |
+
+**Final commit:** `2bdae10` contains the final notebook, model and results. The only later commit adds this README line.
 
 ## Planning documents
 - **[docs/PLAN.md](docs/PLAN.md)** — checklist and deadlines
